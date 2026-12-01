@@ -84,6 +84,81 @@
     "Ten calculations from Lessons 3 and 4, each in three lines. Photograph the page and send it before Tuesday.",
     "Your 60-second video: after a focus block, no more than 20 minutes to film and edit, every fact checked against the lesson."
    ]
+  },
+  {
+   "n": 4,
+   "week": 2,
+   "session": 1,
+   "date": "Tue 1 Dec 2026",
+   "title": "Graphs That Tell the Truth",
+   "summary": "Kiara's followers graph looks like a rocket, until she reads the axis. Three rules for graphs that tell the truth: label every axis, draw one line of best fit, and take the gradient from a big triangle. Then she graphs Granny's water drum and her mother's electric bus.",
+   "video_id": "92cSVGyxuLE",
+   "question_sheet": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-04-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-04-answers.pdf",
+   "corrections": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-04-corrections.pdf",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Galileo, the Scientific Method and the Simple Pendulum",
+     "video_id": "hkXhjGj7eYY",
+     "why": "For experiments: Change one, measure one, keep the rest the same."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 1: Galileo, the Scientific Method and the Simple Pendulum.",
+    "Bring a string about a metre long and something heavy to tie on it. And Granny.",
+    "Ticks: one for the homework, a star for the bus."
+   ]
+  },
+  {
+   "n": 5,
+   "week": 2,
+   "session": 2,
+   "date": "Wed 2 Dec 2026",
+   "title": "The Fair Test",
+   "summary": "Kiara does a real experiment, live, with her grandmother on the stopwatch. Change one thing, measure one thing, keep the rest the same. A pendulum made from string and keys gives her g = 9.8 m/s², and then she writes a planning and design plan for the SBA.",
+   "video_id": "IipCnWRW9RI",
+   "question_sheet": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-05-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-05-answers.pdf",
+   "corrections": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-05-corrections.pdf",
+   "lessons": [
+    {
+     "n": 5,
+     "title": "Scalars and Vectors",
+     "video_id": "zy8wbzVU7w8",
+     "why": "Sets up the next session, Vectors and Resultants (Sat 5 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 5: Scalars and Vectors.",
+    "Write tonight's experiment (the length) as a planning-and-design write-up: all six parts.",
+    "On 30 December we audit your lab book together."
+   ]
+  },
+  {
+   "n": 6,
+   "week": 2,
+   "session": 3,
+   "date": "Sat 5 Dec 2026",
+   "title": "Vectors and Resultants",
+   "summary": "Scalars and vectors: distance and displacement on her mother's bus route, forces in a line, and Dante and Kiara pulling Granny's water drum at right angles. Pythagoras and a scale drawing give the same answer, and an exam question about a boat shows why a velocity needs a direction.",
+   "video_id": "xuxWiKwj8hU",
+   "question_sheet": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-06-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-06-answers.pdf",
+   "corrections": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-06-corrections.pdf",
+   "lessons": [
+    {
+     "n": 6,
+     "title": "Forces, Weight and Derived Units",
+     "video_id": "1-1O9YEE2tk",
+     "why": "For calculations: Formula, Fill, Finish: write the formula, fill in numbers with units, finish with a unit."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 6: Forces, Weight and Derived Units.",
+    "Five resultant questions from Lesson 5: a sketch, the working and a direction for each. Photo by Monday.",
+    "Your vectors video: after a focus block, 20 minutes to edit, numbers checked."
+   ]
   }
  ]
 }
