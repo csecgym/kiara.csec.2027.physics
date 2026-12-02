@@ -9,6 +9,16 @@
   "series_playlist": "https://www.youtube.com/playlist?list=PLXpLmmIybE5c",
   "course_playlist": "https://www.youtube.com/playlist?list=PLVpuEr2xIkJw"
  },
+ "shorts": [
+  {
+   "title": "Kiara's journey so far",
+   "video_id": "1rETcieIkTY"
+  },
+  {
+   "title": "Meet Kiara",
+   "video_id": "jxCJ_dLzB2w"
+  }
+ ],
  "episodes": [
   {
    "n": 1,
