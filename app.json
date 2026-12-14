@@ -169,6 +169,81 @@
     "Five resultant questions from Lesson 5: a sketch, the working and a direction for each. Photo by Monday.",
     "Your vectors video: after a focus block, 20 minutes to edit, numbers checked."
    ]
+  },
+  {
+   "n": 7,
+   "week": 3,
+   "session": 1,
+   "date": "Mon 7 Dec 2026",
+   "title": "Mass, Weight and Units",
+   "summary": "Mass, weight and units: kilograms against newtons, W = mg with Kiara's phone (and the grams slip), an astronaut on the Moon, base and derived units, and converting to SI before you calculate.",
+   "video_id": "FeQpcb96l2Q",
+   "question_sheet": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-07-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-07-answers.pdf",
+   "corrections": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-07-corrections.pdf",
+   "lessons": [
+    {
+     "n": 7,
+     "title": "Moments and Levers",
+     "video_id": "a5sobDLlba8",
+     "why": "Sets up the next session, Moments and Levers (Wed 9 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 7: Moments and Levers.",
+    "Weigh five things in the kitchen: mass in kg, then weight in N.",
+    "Calendar: 6 ticks."
+   ]
+  },
+  {
+   "n": 8,
+   "week": 3,
+   "session": 2,
+   "date": "Wed 9 Dec 2026",
+   "title": "Moments and Levers",
+   "summary": "Moments and levers: why the door handle is far from the hinge, moment = force × distance, the principle of moments on a seesaw with Dante, a metre-rule question, Dante's spanner and three classes of lever.",
+   "video_id": "70jd6qedDxs",
+   "question_sheet": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-08-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-08-answers.pdf",
+   "corrections": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-08-corrections.pdf",
+   "lessons": [
+    {
+     "n": 8,
+     "title": "Centre of Gravity and Stability",
+     "video_id": "KWvvizIiN4s",
+     "why": "Sets up the next session, Centre of Gravity (Sat 12 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 8: Centre of Gravity and Stability.",
+    "Three levers from home: sketch, label pivot, load and effort, name the class.",
+    "Don't film anything tall until Saturday."
+   ]
+  },
+  {
+   "n": 9,
+   "week": 3,
+   "session": 3,
+   "date": "Sat 12 Dec 2026",
+   "title": "Centre of Gravity",
+   "summary": "Centre of gravity: Kiara's ring light fell over, and she finds out why. The plumb-line practical, why things topple, low and wide, three kinds of equilibrium, the fix, and a three-mark explanation.",
+   "video_id": "uDg0xw2p8EU",
+   "question_sheet": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-09-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-09-answers.pdf",
+   "corrections": "https://csecgym.github.io/kiara.csec.2027.physics/sheets/ep-09-corrections.pdf",
+   "lessons": [
+    {
+     "n": 9,
+     "title": "Deformation and Hooke's Law",
+     "video_id": "JtDh7AFtsy8",
+     "why": "Sets up the next session, Hooke's Law (Mon 14 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 9: Deformation and Hooke's Law.",
+    "Find the centre of gravity of a cereal-box card with a thread and a key.",
+    "Calendar: 8 ticks. Keep the streak."
+   ]
   }
  ]
 }

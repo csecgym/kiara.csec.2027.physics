@@ -19,5 +19,8 @@ For every episode: the blank question sheet to try yourself, Kiara's answers, an
 - [Episode 4: Graphs That Tell the Truth](https://youtu.be/92cSVGyxuLE): [question sheet](sheets/ep-04-question-sheet.pdf), [answers](sheets/ep-04-answers.pdf), [corrections](sheets/ep-04-corrections.pdf)
 - [Episode 5: The Fair Test](https://youtu.be/IipCnWRW9RI): [question sheet](sheets/ep-05-question-sheet.pdf), [answers](sheets/ep-05-answers.pdf), [corrections](sheets/ep-05-corrections.pdf)
 - [Episode 6: Vectors and Resultants](https://youtu.be/xuxWiKwj8hU): [question sheet](sheets/ep-06-question-sheet.pdf), [answers](sheets/ep-06-answers.pdf), [corrections](sheets/ep-06-corrections.pdf)
+- [Episode 7: Mass, Weight and Units](https://youtu.be/FeQpcb96l2Q): [question sheet](sheets/ep-07-question-sheet.pdf), [answers](sheets/ep-07-answers.pdf), [corrections](sheets/ep-07-corrections.pdf)
+- [Episode 8: Moments and Levers](https://youtu.be/70jd6qedDxs): [question sheet](sheets/ep-08-question-sheet.pdf), [answers](sheets/ep-08-answers.pdf), [corrections](sheets/ep-08-corrections.pdf)
+- [Episode 9: Centre of Gravity](https://youtu.be/uDg0xw2p8EU): [question sheet](sheets/ep-09-question-sheet.pdf), [answers](sheets/ep-09-answers.pdf), [corrections](sheets/ep-09-corrections.pdf)
 
 Kiara, her family and her school are fictional; the 2025 school phone guidelines, the plans for social media rules for young people, the water outages in St John and Barbados' 60th anniversary of Independence are real.
